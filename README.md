@@ -8,8 +8,7 @@
 
 ### I am a __web developer__
 
-- 🔭 enjoy working with __React, Typescript, Python, Go__
-- 🌱 learning __Java__
+- 🔭 enjoy working with __React, Typescript, Python, Go, Java__
 
 <br/>
 
